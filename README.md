@@ -7,13 +7,13 @@
 </p>
 
 <p align="center">
-  Systems and Android developer focused on static recompilation to native ARM64, Vulkan graphics pipelines, console emulation, and hardware telemetry tooling. Technical benchmarks and engineering deep-dives published on <a href="https://youtube.com/@DFDX47"><strong>@DFDX47</strong></a>.
+  Systems &amp; Android Developer focused on native ARM64 ports, static recompilation, Vulkan graphics emulation, and hardware telemetry tooling. Technical benchmarks and architecture deep-dives published on <a href="https://youtube.com/@DFDX47"><strong>@DFDX47</strong></a>.
 </p>
 
 <p align="center">
-  <a href="https://youtube.com/@DFDX47"><img src="https://img.shields.io/badge/YOUTUBE-%40DFDX47-E2B874?style=flat-square&logo=youtube&logoColor=E2B874&labelColor=1B1916" alt="YouTube @DFDX47" /></a>
-  <a href="https://dfdx047.github.io/media-kit/"><img src="https://img.shields.io/badge/MEDIA_KIT-OFFICIAL-E2B874?style=flat-square&labelColor=1B1916" alt="Official Media Kit" /></a>
-  <a href="mailto:dfdinbox@gmail.com"><img src="https://img.shields.io/badge/BUSINESS-dfdinbox%40gmail.com-E2B874?style=flat-square&labelColor=1B1916" alt="Business and Collaborations" /></a>
+  <a href="https://youtube.com/@DFDX47"><img src="https://img.shields.io/badge/YOUTUBE-%40DFDX47-FF2A85?style=flat-square&logo=youtube&logoColor=FFFFFF&labelColor=140B29" alt="YouTube @DFDX47" /></a>
+  <a href="https://dfdx047.github.io/media-kit/"><img src="https://img.shields.io/badge/MEDIA_KIT-OFFICIAL-00F0FF?style=flat-square&labelColor=140B29" alt="Official Media Kit" /></a>
+  <a href="mailto:dfdinbox@gmail.com"><img src="https://img.shields.io/badge/BUSINESS-dfdinbox%40gmail.com-9D4EDD?style=flat-square&labelColor=140B29" alt="Business and Collaborations" /></a>
 </p>
 
 ---

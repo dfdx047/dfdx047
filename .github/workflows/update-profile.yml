@@ -55,14 +55,14 @@ jobs:
         with:
           github_user_name: dfdx047
           outputs: |
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#F3EBDD&color_dots=#1B1916,#5E4B2B,#9E7B42,#C89B54,#E2B874
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#00F0FF&color_dots=#180E2E,#4A156B,#8A1C7C,#D91E85,#FF2A85
 
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Apply F1 Editorial framing to snake SVG
+      - name: Apply Synthwave framing to snake SVG
         run: python3 .github/scripts/style_snake.py dist/github-contribution-grid-snake-dark.svg
 
       - name: Deploy contribution animation to output branch
